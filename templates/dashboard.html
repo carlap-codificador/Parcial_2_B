@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center">
+  <h3>Bienvenido, {{ usuario }}</h3>
+  <p class="mt-3">Desde aquí puedes gestionar tus tareas personales.</p>
+  <a href="{{ url_for('index') }}" class="btn btn-primary">Ir a Mis Tareas</a>
+</div>
+{% endblock %}

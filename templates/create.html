@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h4 class="mb-3">Registrar Nueva Tarea</h4>
+<form method="POST">
+  <div class="mb-3">
+    <label class="form-label">Título</label>
+    <input type="text" name="title" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Descripción</label>
+    <textarea name="description" class="form-control" rows="3"></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary">Guardar</button>
+  <a href="{{ url_for('index') }}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}
